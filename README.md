@@ -26,3 +26,12 @@ Each day's notes and practice code are committed here as I work through my 30-da
 
 - GitHub: [github.com/sreerag1101](https://github.com/sreerag1101)
 - LinkedIn: [linkedin.com/in/sreerag-a-489151264](https://www.linkedin.com/in/sreerag-a-489151264)
+
+
+## Team Projects (with Aslam Suneer)
+I contributed across all sides - data, model, code, documentation.
+- [Leaf Disease Detection](https://github.com/AslamSuneer/Leaf_Disease_Detection) - YOLOv8 + Hybrid CNN, 94%+ accuracy
+- [Face Recognition Attendance](https://github.com/AslamSuneer/Face_Recognation_Attendance_System) - CNN + OpenCV, 97%+ accuracy
+- [Movie Recommendation Engine](https://github.com/AslamSuneer/Movie_Recommendation_Engine) - TF-IDF + cosine similarity
+- [Spam Email Detection](https://github.com/AslamSuneer/Spam_Email_Detection-Data_analytics_project)
+- [Parking Management System](https://github.com/AslamSuneer/Parking_Management_System-DBMS)
