@@ -1,0 +1,27 @@
+{
+  "latest_date": "2026-12-22",
+  "latest_gold_price": 3597.699951171875,
+  "n_train": 3402,
+  "n_test": 851,
+  "best_alpha": 1000.0,
+  "metrics": {
+    "Naive (tomorrow = today)": {
+      "MAE ($)": 34.08344029427696,
+      "RMSE ($)": 54.26749212417705,
+      "MAPE (%)": 0.9671855047078548,
+      "Direction accuracy (%)": null
+    },
+    "Mean-return baseline": {
+      "MAE ($)": 34.043165571290565,
+      "RMSE ($)": 54.25857865225352,
+      "MAPE (%)": 0.9658958463582348,
+      "Direction accuracy (%)": 54.64159811985899
+    },
+    "Ridge regression": {
+      "MAE ($)": 34.19184157988872,
+      "RMSE ($)": 54.149509296060984,
+      "MAPE (%)": 0.970852455123849,
+      "Direction accuracy (%)": 50.88131609870741
+    }
+  }
+}
